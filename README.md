@@ -1,10 +1,11 @@
+
+
 # To-Do App
+
+Live demo: https://react-to-do-app-gnjenz.vercel.app/
 
 A clean, responsive task manager built with **React**, **TypeScript** and **Vite**. Create tasks with a priority, category and deadline, then search, filter and sort them. Everything is saved in your browser, so your tasks are still there after a refresh.
 
-<!-- Add a screenshot or GIF of the app here, e.g.:
-![App screenshot](./docs/screenshot.png)
--->
 
 ## Features
 
