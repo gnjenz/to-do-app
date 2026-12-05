@@ -45,7 +45,7 @@ A clean, responsive task manager built with **React**, **TypeScript** and **Vite
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/gnjenz/react-to-do-app.git
+git clone https://github.com/gnjenz/react-to-do-app-gnjenz.git
 
 # 2. Go into the project folder
 cd <to-do-app>
