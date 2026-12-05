@@ -8,10 +8,10 @@ import './App.css'
     id: number;
     header: string;
     completed: boolean;
-    vaznost: VaznostType;
-    rok: string;
-    kategorija: KategorijaType;
-    kreiran: string;
+    priority: VaznostType;
+    deadline: string;
+    category: KategorijaType;
+    created: string;
   }
 
   type FilterType = "svi" | "aktivni" | "uradjeni";
@@ -64,7 +64,7 @@ useEffect(() => {
 
  function dodajTask(): void {
   if (tekst.trim() === "") return;
-  setListaTaskova(prev => [...prev, { id: Date.now(), header: tekst, completed: false, vaznost, rok, kategorija, kreiran: new Date().toISOString() }]);
+  setListaTaskova(prev => [...prev, { id: Date.now(), header: tekst, completed: false, priority: 'low', deadline: "", category: "other", created: new Date().toISOString() }]);
   setTekst("");
   setRok("");
   setPoruka("Task added successfully");
@@ -108,16 +108,16 @@ function obrisiTask(id: number): void {
 
 const prikazaniTaskovi = [...filtriraniTaskovi].sort((a, b) => {
   if (sortiranje === "kreiran") {
-    return b.kreiran.localeCompare(a.kreiran);          
+    return b.created.localeCompare(a.created);          
   }
   if (sortiranje === "rok") {
-    if (a.rok === "" && b.rok === "") return 0;
-    if (a.rok === "") return 1;                          
-    if (b.rok === "") return -1;
-    return a.rok.localeCompare(b.rok);                   
+    if (a.deadline === "" && b.deadline === "") return 0;
+    if (a.deadline === "") return 1;                          
+    if (b.deadline === "") return -1;
+    return a.deadline.localeCompare(b.deadline);                   
   }
   if (sortiranje === "prioritet") {
-    return tezina[b.vaznost] - tezina[a.vaznost];        
+    return tezina[b.priority] - tezina[a.priority];        
   }
   return 0;                                              
 });
@@ -228,10 +228,10 @@ return (
       onToggle={() => toggleTask(task.id)}
       onDelete={() => obrisiTask(task.id)}
       onSave={(izmena) => izmeniTask(task.id, izmena)}
-      vaznost={task.vaznost}
-      rok={task.rok}
-      kategorija={task.kategorija}
-      kreiran={task.kreiran} 
+      vaznost={task.priority}
+      rok={task.deadline}
+      kategorija={task.category}
+      kreiran={task.created} 
     />
   ))}
       </ul>
