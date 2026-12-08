@@ -93,7 +93,7 @@ type TaskType = {
   id: number;
   header: string;
   completed: boolean;
-  priority: "low" | "medium" | "high";   // priority
+  priority: "low" | "medium" | "high";   
   deadline: string;                          // deadline ("" if none)
   category: "job" | "school" | "house" | "shopping" | "personal" | "other";
   created: string;                      // creation time (ISO string)
