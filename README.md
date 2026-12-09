@@ -9,19 +9,21 @@ A clean, responsive task manager built with **React**, **TypeScript** and **Vite
 
 ## Features
 
-- **Add tasks** with a name, priority, category and optional deadline
-- **Priority levels:** low, medium and high, shown as a colored dot (gray, orange, red) with a tooltip on hover
-- **Categories:** Job, School, House, Shopping, Personal, Other
-- **Edit tasks** in a pop-up window (name, priority, category and deadline)
-- **Delete with confirmation:** a pop-up shows the task details and asks "Are you sure?" before removing it
-- **Task details window:** status, priority, category, deadline and creation time
-- **Mark tasks as done** with a checkbox (completed tasks are crossed out)
-- **Search** tasks by name
-- **Filter** by All, Active or Done
-- **Sort** by newest first, earliest deadline or highest priority
-- **Empty-state messages** that depend on the current filter and search
-- **Persistent storage** with `localStorage`
-- **Responsive layout** that works on desktop, tablet and phone
+- Add tasks with a name, priority, category and optional deadline
+- Priority levels: low, medium and high, shown as a colored dot (gray, orange, red) with a tooltip on hover
+- Categories: Job, School, House, Shopping, Personal, Other
+- Edit tasks in a pop-up window (name, priority, category and deadline)
+- Delete with confirmation: a pop-up shows the task details and asks "Are you sure?" before removing it
+- Task details window: status, priority, category, deadline and creation time
+- Mark tasks as done with a checkbox (completed tasks are crossed out)
+- Search tasks by name
+- Filter by All, Active or Done
+- Sort by newest first, earliest deadline or highest priority
+- Empty-state messages that depend on the current filter and search
+- Persistent storage with `localStorage`
+- Responsive layout that works on desktop, tablet and phone
+- Installable as a Progressive Web App (PWA)
+- Works offline
 
 ## Tech Stack
 
