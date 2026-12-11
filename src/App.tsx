@@ -270,7 +270,7 @@ return (
     <div className="grupa">
       <label htmlFor="rok">Deadline (optional):</label>
       <input id="rok" className="polje izbor" type="date"
-        value={rok} onChange={(e) => setRok(e.target.value)} />
+        value={rok} onChange={(e) => setRok(e.target.value)} min={new Date().toISOString().split("T")[0]}/>
     </div>
 
     <button className="dugmeAdd" data-tip = 'Add new task' onClick={dodajTask}>+</button>
