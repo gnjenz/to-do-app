@@ -36,9 +36,9 @@ export default function Task({header, completed, onDelete, onToggle, onSave, vaz
   function sacuvaj() {
     if (draft.trim() === "") return;   
     onSave({header: draft.trim(),
-      vaznost: draftVaznost,
-      kategorija: draftKategorija,
-      rok: draftRok,});              
+      priority: draftVaznost,
+      category: draftKategorija,
+      deadline: draftRok,});              
     setIsEditing(false);
   }
 

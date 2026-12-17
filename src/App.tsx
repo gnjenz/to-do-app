@@ -28,9 +28,9 @@ import './App.css'
 
 export type IzmenaType = {
   header: string;
-  vaznost: VaznostType;
-  kategorija: KategorijaType;
-  rok: string;
+  priority: VaznostType;
+  category: KategorijaType;
+  deadline: string;
 };
 
 type SortType = "none" | "kreiran" | "rok" | "prioritet";
@@ -64,7 +64,7 @@ useEffect(() => {
 
  function dodajTask(): void {
   if (tekst.trim() === "") return;
-  setListaTaskova(prev => [...prev, { id: Date.now(), header: tekst, completed: false, priority: 'low', deadline: "", category: "other", created: new Date().toISOString() }]);
+  setListaTaskova(prev => [...prev, { id: Date.now(), header: tekst, completed: false, priority: vaznost, deadline: rok, category: kategorija, created: new Date().toISOString() }]);
   setTekst("");
   setRok("");
   setPoruka("Task added successfully");
